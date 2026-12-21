@@ -1,0 +1,16 @@
+/target/
+/Prisma Studio/
+/*.exe
+/*.log
+/*.pdb
+
+# Datos locales de Prisma y credenciales
+*.prisma
+*.prisma.*
+.env
+.env.*
+!.env.example
+client_secret*.json
+credentials*.json
+*.pem
+*.key

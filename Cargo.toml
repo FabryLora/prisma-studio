@@ -1,0 +1,31 @@
+[package]
+name = "prisma-studio"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-2.0-or-later"
+
+[dependencies]
+eframe = { version = "0.32", default-features = false, features = ["default_fonts", "glow"] }
+libloading = "0.8"
+base64 = "0.22"
+webbrowser = "1.2"
+time = "0.3"
+ring = "0.17"
+subtle = "2"
+image = { version = "0.25", default-features = false, features = ["png", "gif", "webp", "jpeg"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rfd = "0.15"
+tungstenite = { version = "0.28", features = ["native-tls"] }
+ureq = { version = "3", features = ["json"] }
+url = "2"
+windows-sys = { version = "0.61", features = [
+    "Win32_Security_Cryptography",
+    "Win32_System_LibraryLoader",
+    "Win32_System_SystemInformation",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[profile.dev]
+debug = 0
